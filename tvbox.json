@@ -215,6 +215,12 @@
    "changeable": 1
   },
   {
+   "key": "创享",
+   "name": "创享 | 采集",
+   "type": 1,
+   "api": "https://ys.cxkjg.cn/api/provide/vod/"
+  },
+  {
    "key": "索尼",
    "name": "索尼 | 采集 ",
    "type": 1,
@@ -2869,6 +2875,16 @@
    "changeable": 1
   },
   {
+   "key": "jsdb",
+   "name": "金陵 • 影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/py/jsdb.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1
+  },
+  {
    "key": "Ncat",
    "name": "网飞猫",
    "type": 3,
@@ -3435,12 +3451,6 @@
    "type": 1,
    "api": "https://caiji.dbzy5.com/api.php/provide/vod/",
    "quickSearch": 1
-  },
-  {
-   "key": "创享",
-   "name": "创享 | 采集",
-   "type": 1,
-   "api": "https://ys.cxkjg.cn/api/provide/vod/"
   },
   {
    "key": "金鹰",
