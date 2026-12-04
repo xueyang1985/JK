@@ -249,6 +249,15 @@
    "changeable": 1
   },
   {
+   "key": "金鹰",
+   "name": "金鹰 | 采集",
+   "type": 1,
+   "api": "https://jyzyapi.com/api.php/provide/vod/",
+   "quickSearch": 1,
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
    "key": "新浪",
    "name": "新浪 | 采集",
    "type": 1,
@@ -340,6 +349,14 @@
    "quickSearch": 1
   },
   {
+   "key": "光速资源",
+   "name": "光速资源(切)",
+   "type": 1,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1
+  },
+  {
    "key": "新浪资源",
    "name": "新浪资源(切)",
    "type": 1,
@@ -377,24 +394,6 @@
    "playerType": 1,
    "ext": "http://op.ysdqjs.cn$$$null$$$1",
    "searchable": 1
-  },
-  {
-   "key": "追剧",
-   "name": "弹幕 | 追剧[jar]",
-   "type": 3,
-   "api": "csp_TTian",
-   "playerType": 1,
-   "ext": "http://app.kzjtv.com$$$null$$$1",
-   "searchable": 1
-  },
-  {
-   "key": "NanGua",
-   "name": "弹幕 | 南瓜[jar]",
-   "type": 3,
-   "api": "csp_NanGua",
-   "searchable": 1,
-   "changeable": 1,
-   "ext": "null$$$1"
   }
  ],
  "lives": [
