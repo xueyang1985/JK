@@ -1,5 +1,5 @@
 {
- "built_at_utc": "2026-12-04T10:28:13Z",
+ "built_at_utc": "2026-12-05T02:43:02Z",
  "main_source": "qist/js",
  "sources_ok": [
   "qist/js",
@@ -31,8 +31,8 @@
   "script": 276,
   "script-fail": 24,
   "cms": 28,
-  "no-api": 8,
   "cms-empty": 3,
+  "no-api": 8,
   "cms-timeout": 9
  },
  "spider": {
