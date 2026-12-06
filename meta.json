@@ -1,5 +1,5 @@
 {
- "built_at_utc": "2026-12-05T02:43:02Z",
+ "built_at_utc": "2026-12-06T01:57:46Z",
  "main_source": "qist/js",
  "sources_ok": [
   "qist/js",
@@ -28,12 +28,12 @@
  },
  "probe_notes": {
   "jar-site": 64,
-  "script": 276,
-  "script-fail": 24,
-  "cms": 28,
+  "script": 275,
+  "script-fail": 25,
+  "cms": 27,
   "cms-empty": 3,
   "no-api": 8,
-  "cms-timeout": 9
+  "cms-timeout": 10
  },
  "spider": {
   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar",

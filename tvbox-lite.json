@@ -215,13 +215,6 @@
    "changeable": 1
   },
   {
-   "key": "创享",
-   "name": "创享 | 采集",
-   "type": 1,
-   "api": "https://ys.cxkjg.cn/api/provide/vod/",
-   "searchable": 1
-  },
-  {
    "key": "索尼",
    "name": "索尼 | 采集 ",
    "type": 1,
@@ -1047,6 +1040,13 @@
    "filterable": 1,
    "changeable": 1,
    "playerType": 2
+  },
+  {
+   "key": "创享",
+   "name": "创享 | 采集",
+   "type": 1,
+   "api": "https://ys.cxkjg.cn/api/provide/vod/",
+   "searchable": 1
   },
   {
    "key": "樱花",
