@@ -215,6 +215,12 @@
    "changeable": 1
   },
   {
+   "key": "创享",
+   "name": "创享 | 采集",
+   "type": 1,
+   "api": "https://ys.cxkjg.cn/api/provide/vod/"
+  },
+  {
    "key": "索尼",
    "name": "索尼 | 采集 ",
    "type": 1,
@@ -1559,12 +1565,6 @@
    "type": 1,
    "api": "https://caiji.dbzy5.com/api.php/provide/vod/",
    "quickSearch": 1
-  },
-  {
-   "key": "创享",
-   "name": "创享 | 采集",
-   "type": 1,
-   "api": "https://ys.cxkjg.cn/api/provide/vod/"
   },
   {
    "key": "樱花",

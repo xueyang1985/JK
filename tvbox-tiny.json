@@ -215,6 +215,13 @@
    "changeable": 1
   },
   {
+   "key": "创享",
+   "name": "创享 | 采集",
+   "type": 1,
+   "api": "https://ys.cxkjg.cn/api/provide/vod/",
+   "searchable": 1
+  },
+  {
    "key": "索尼",
    "name": "索尼 | 采集 ",
    "type": 1,
@@ -386,15 +393,6 @@
    "api": "csp_TTian",
    "playerType": 1,
    "ext": "http://op.ysdqjs.cn$$$null$$$1",
-   "searchable": 1
-  },
-  {
-   "key": "追剧",
-   "name": "弹幕 | 追剧[jar]",
-   "type": 3,
-   "api": "csp_TTian",
-   "playerType": 1,
-   "ext": "http://app.kzjtv.com$$$null$$$1",
    "searchable": 1
   }
  ],

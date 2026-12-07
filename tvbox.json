@@ -215,6 +215,12 @@
    "changeable": 1
   },
   {
+   "key": "创享",
+   "name": "创享 | 采集",
+   "type": 1,
+   "api": "https://ys.cxkjg.cn/api/provide/vod/"
+  },
+  {
    "key": "索尼",
    "name": "索尼 | 采集 ",
    "type": 1,
@@ -3282,6 +3288,17 @@
    "filterable": 1
   },
   {
+   "key": "dbokutv_key",
+   "name": "🐼｜独播库",
+   "type": 3,
+   "api": "https://files.catbox.moe/gd1tos.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.33
+   },
+   "changeable": 1
+  },
+  {
    "key": "AQY",
    "name": "爱奇艺",
    "type": 3,
@@ -3294,13 +3311,6 @@
    "type": 3,
    "api": "https://szyyds.cn/js/6F02.js",
    "ext": "https://szyyds.cn/js/8aae.js"
-  },
-  {
-   "key": "TX",
-   "name": "腾讯视频",
-   "type": 3,
-   "api": "https://szyyds.cn/js/6F02.js",
-   "ext": "https://szyyds.cn/js/7294.js"
   },
   {
    "key": "MG",
@@ -3451,12 +3461,6 @@
    "type": 1,
    "api": "https://caiji.dbzy5.com/api.php/provide/vod/",
    "quickSearch": 1
-  },
-  {
-   "key": "创享",
-   "name": "创享 | 采集",
-   "type": 1,
-   "api": "https://ys.cxkjg.cn/api/provide/vod/"
   },
   {
    "key": "樱花",
@@ -3671,15 +3675,11 @@
    "ext": "http://home.jundie.top:666/JS/dr_py/js/爱看机器人.js"
   },
   {
-   "key": "dbokutv_key",
-   "name": "🐼｜独播库",
+   "key": "TX",
+   "name": "腾讯视频",
    "type": 3,
-   "api": "https://files.catbox.moe/gd1tos.js",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "changeable": 1
+   "api": "https://szyyds.cn/js/6F02.js",
+   "ext": "https://szyyds.cn/js/7294.js"
   },
   {
    "key": "tenteng",
