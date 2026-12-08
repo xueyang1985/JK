@@ -63,40 +63,6 @@
    ]
   },
   {
-   "key": "非凡",
-   "name": "影视 • 非凡[直连]",
-   "type": 1,
-   "api": "http://ffzy.tv/api.php/provide/vod/",
-   "searchable": 1,
-   "categories": [
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "记录片",
-    "台湾剧",
-    "日本剧",
-    "海外剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "欧美综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "港台动漫",
-    "海外动漫"
-   ]
-  },
-  {
    "key": "U酷资源風",
    "name": "影视 • 尤酷[直连]",
    "type": 1,
@@ -213,13 +179,6 @@
    "api": "https://360zy.com/api.php/provide/vod/",
    "searchable": 1,
    "changeable": 1
-  },
-  {
-   "key": "创享",
-   "name": "创享 | 采集",
-   "type": 1,
-   "api": "https://ys.cxkjg.cn/api/provide/vod/",
-   "searchable": 1
   },
   {
    "key": "索尼",
@@ -394,6 +353,24 @@
    "playerType": 1,
    "ext": "http://op.ysdqjs.cn$$$null$$$1",
    "searchable": 1
+  },
+  {
+   "key": "追剧",
+   "name": "弹幕 | 追剧[jar]",
+   "type": 3,
+   "api": "csp_TTian",
+   "playerType": 1,
+   "ext": "http://app.kzjtv.com$$$null$$$1",
+   "searchable": 1
+  },
+  {
+   "key": "NanGua",
+   "name": "弹幕 | 南瓜[jar]",
+   "type": 3,
+   "api": "csp_NanGua",
+   "searchable": 1,
+   "changeable": 1,
+   "ext": "null$$$1"
   }
  ],
  "lives": [
