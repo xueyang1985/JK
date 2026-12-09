@@ -1,5 +1,5 @@
 {
- "built_at_utc": "2026-12-08T06:56:17Z",
+ "built_at_utc": "2026-12-09T05:12:08Z",
  "main_source": "qist/js",
  "sources_ok": [
   "qist/js",
@@ -13,11 +13,11 @@
   "apaodh/xhb"
  ],
  "sources_failed": [],
- "sites_before_probe": 412,
- "sites_after_probe": 404,
+ "sites_before_probe": 413,
+ "sites_after_probe": 405,
  "per_source": {
   "qist/js": 298,
-  "qist/jsm": 26,
+  "qist/jsm": 27,
   "qist/ds": 1,
   "clun": 79,
   "jundie": 2,
@@ -30,10 +30,10 @@
   "jar-site": 64,
   "script": 276,
   "script-fail": 24,
-  "cms": 26,
-  "no-api": 8,
+  "cms": 29,
   "cms-empty": 3,
-  "cms-timeout": 11
+  "no-api": 8,
+  "cms-timeout": 9
  },
  "spider": {
   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar",
