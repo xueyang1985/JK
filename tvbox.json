@@ -1130,12 +1130,6 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/voflix.js"
   },
   {
-   "key": "drpy_js_Fun4K",
-   "name": "影视 | Fun4K[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/Fun4K.js"
-  },
-  {
    "key": "drpy_js_cokemv[V2]",
    "name": "影视 | cokemv[V2]",
    "type": 3,
@@ -1209,12 +1203,6 @@
    "name": "影视 | 百度测试[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/jsapi2.js"
-  },
-  {
-   "key": "drpy_js_AnFuns",
-   "name": "动漫 | AnFuns[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/AnFuns.js"
   },
   {
    "key": "drpy_js_NyaFun",
@@ -1302,30 +1290,6 @@
    "quickSearch": 1,
    "changeable": 1,
    "timeout": 30
-  },
-  {
-   "key": "drpy_js_JRKAN直播",
-   "name": "体育 | JRKAN直播[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy.min.js",
-   "changeable": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 1
-   },
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/JRKAN直播.js"
-  },
-  {
-   "key": "drpy_js_抓饭体育",
-   "name": "体育 | 抓饭体育[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy.min.js",
-   "changeable": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 1
-   },
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/抓饭体育.js"
   },
   {
    "key": "lf_js_lf_live",
@@ -1500,12 +1464,6 @@
    "quickSearch": 1,
    "filterable": 1,
    "changeable": 1
-  },
-  {
-   "key": "py_apples",
-   "name": "苹果[py]",
-   "type": 3,
-   "api": "https://clun.top/py/apples.py"
   },
   {
    "key": "py_maple",
@@ -2075,18 +2033,6 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/两个BT.js"
   },
   {
-   "key": "drpy_js_量子影视",
-   "name": "影视 | 量子影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/量子影视.js"
-  },
-  {
-   "key": "drpy_js_农民",
-   "name": "影视 | 农民影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/农民影视.js"
-  },
-  {
    "key": "drpy_js_在线之家",
    "name": "影视 | 在线之家[js]",
    "type": 3,
@@ -2111,40 +2057,16 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/蛋蛋剧.js"
   },
   {
-   "key": "drpy_js_B站影视",
-   "name": "影视 | B站影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/B站影视.js"
-  },
-  {
-   "key": "drpy_js_凌云影视",
-   "name": "影视 | 凌云影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/凌云影视.js"
-  },
-  {
    "key": "drpy_js_孜然影视",
    "name": "影视 | 孜然影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/孜然影视.js"
   },
   {
-   "key": "drpy_js_我爱跟剧",
-   "name": "影视 | 我爱跟剧[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/我爱跟剧.js"
-  },
-  {
    "key": "drpy_js_干饭影视",
    "name": "影视 | 干饭影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/干饭影视.js"
-  },
-  {
-   "key": "drpy_js_秋霞影视",
-   "name": "影视 | 秋霞影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/秋霞影视.js"
   },
   {
    "key": "drpy_js_阿布影院",
@@ -2189,18 +2111,6 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/539影视.js"
   },
   {
-   "key": "drpy_js_188影视",
-   "name": "影视 | 188影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/188影视.js"
-  },
-  {
-   "key": "drpy_js_哔嘀影视",
-   "name": "影视 | 哔嘀影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/哔嘀影视.js"
-  },
-  {
    "key": "drpy_js_18哈",
    "name": "影视 | 18哈[js]",
    "type": 3,
@@ -2219,34 +2129,10 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/TVB云播.js"
   },
   {
-   "key": "drpy_js_UrleBird[飞]",
-   "name": "影视 | UrleBird[飞][js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/UrleBird[飞].js"
-  },
-  {
    "key": "drpy_js_爱看影院",
    "name": "影视 | 爱看影院[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/爱看影院.js"
-  },
-  {
-   "key": "drpy_js_北川影视",
-   "name": "影视 | 北川影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/北川影视.js"
-  },
-  {
-   "key": "drpy_js_尘落影视",
-   "name": "影视 | 尘落影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/尘落影视.js"
-  },
-  {
-   "key": "drpy_js_达达龟",
-   "name": "影视 | 达达龟[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/达达龟.js"
   },
   {
    "key": "drpy_js_蛋蛋赞",
@@ -2255,22 +2141,10 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/蛋蛋赞.js"
   },
   {
-   "key": "drpy_js_多瑙影视",
-   "name": "影视 | 多瑙影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/多瑙影视.js"
-  },
-  {
    "key": "drpy_js_剧迷su",
    "name": "影视 | 剧迷su[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/剧迷su.js"
-  },
-  {
-   "key": "drpy_js_看韩剧",
-   "name": "影视 | 看韩剧[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/看韩剧.js"
   },
   {
    "key": "drpy_js_看了么",
@@ -2339,18 +2213,6 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/宝片[V2].js"
   },
   {
-   "key": "drpy_js_刺桐[V2]",
-   "name": "影视 | 刺桐[V2][js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/刺桐[V2].js"
-  },
-  {
-   "key": "drpy_js_咕噜[V2]",
-   "name": "影视 | 咕噜[V2]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/咕噜[V2].js"
-  },
-  {
    "key": "drpy_js_吼吼[V2]",
    "name": "影视 | 吼吼[V2]",
    "type": 3,
@@ -2381,22 +2243,10 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/思古影视[V2].js"
   },
   {
-   "key": "drpy_js_映迷[V2]",
-   "name": "影视 | 映迷[V2]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/映迷[V2].js"
-  },
-  {
    "key": "drpy_js_美益达[V2]",
    "name": "影视 | 美益达[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/美益达[V2].js"
-  },
-  {
-   "key": "drpy_js_喵次元",
-   "name": "影视 | 喵次元[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/喵次元.js"
   },
   {
    "key": "drpy_js_爱看机器人",
@@ -2420,22 +2270,10 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/348电影网.js"
   },
   {
-   "key": "drpy_js_4K电影网",
-   "name": "影视 | 4K电影网[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/4K电影网.js"
-  },
-  {
    "key": "drpy_js_8号影院",
    "name": "影视 | 8号影院[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/8号影院.js"
-  },
-  {
-   "key": "drpy_js_NY影院",
-   "name": "影视 | NY影院[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/NY影院.js"
   },
   {
    "key": "drpy_js_被窝电影",
@@ -2492,22 +2330,10 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/美剧网.js"
   },
   {
-   "key": "drpy_js_米爱影视",
-   "name": "影视 | 米爱影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/米爱影视.js"
-  },
-  {
    "key": "drpy_js_免费看",
    "name": "影视 | 免费看[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/免费看.js"
-  },
-  {
-   "key": "drpy_js_奈飞中文",
-   "name": "影视 | 奈飞中文[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/奈飞中文.js"
   },
   {
    "key": "drpy_js_皮皮鸭",
@@ -2526,24 +2352,6 @@
    "name": "影视 | 热播之家[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/热播之家.js"
-  },
-  {
-   "key": "drpy_js_人人影视",
-   "name": "影视 | 人人影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/人人影视.js"
-  },
-  {
-   "key": "drpy_js_骚火电影",
-   "name": "影视 | 骚火电影[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/骚火电影.js"
-  },
-  {
-   "key": "drpy_js_时光影视",
-   "name": "影视 | 时光影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/时光影视.js"
   },
   {
    "key": "drpy_js_思古影视",
@@ -2576,12 +2384,6 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/蜥蜴影视.js"
   },
   {
-   "key": "drpy_js_新视觉影视",
-   "name": "影视 | 新视觉影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/新视觉影视.js"
-  },
-  {
    "key": "drpy_js_星辰影院",
    "name": "影视 | 星辰影院[js]",
    "type": 3,
@@ -2592,12 +2394,6 @@
    "name": "影视 | 玄天[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/玄天.js"
-  },
-  {
-   "key": "drpy_js_映迷影院",
-   "name": "影视 | 映迷影院[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/映迷影院.js"
   },
   {
    "key": "drpy_js_中国人",
@@ -2658,12 +2454,6 @@
    "name": "动漫 | 异世界动漫[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/异世界动漫.js"
-  },
-  {
-   "key": "drpy_js_怡萱动漫",
-   "name": "动漫 | 怡萱动漫[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/怡萱动漫.js"
   },
   {
    "key": "drpy_js_我的哔哩",
@@ -2836,13 +2626,6 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/小宝影院[飞].js"
   },
   {
-   "key": "drpy_js_短视频",
-   "name": "聚合 | 短视频[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/短视频.js",
-   "changeable": 0
-  },
-  {
    "key": "drpy_js_酷6网",
    "name": "聚合 | 酷6网[js]",
    "type": 3,
@@ -2872,6 +2655,28 @@
    }
   },
   {
+   "key": "drpy_js_JRKAN直播",
+   "name": "体育 | JRKAN直播[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/JRKAN直播.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   }
+  },
+  {
+   "key": "drpy_js_抓饭体育",
+   "name": "体育 | 抓饭体育[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/抓饭体育.js",
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   }
+  },
+  {
    "key": "drpy_js_好趣网",
    "name": "电视 | 好趣网[js]",
    "type": 3,
@@ -2893,28 +2698,6 @@
    "name": "音频 | DJ音乐[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/DJ音乐.js",
-   "changeable": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 1
-   }
-  },
-  {
-   "key": "drpy_js_啦啦DJ",
-   "name": "音频 | 啦啦DJ[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/啦啦DJ.js",
-   "changeable": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 1
-   }
-  },
-  {
-   "key": "drpy_js_爱车MV",
-   "name": "MV | 爱车MV[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/爱车MV.js",
    "changeable": 0,
    "style": {
     "type": "rect",
