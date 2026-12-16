@@ -1,5 +1,5 @@
 {
- "built_at_utc": "2026-12-15T15:10:25Z",
+ "built_at_utc": "2026-12-16T09:22:45Z",
  "main_source": "qist/js",
  "sources_ok": [
   "qist/js",
@@ -13,13 +13,13 @@
   "apaodh/xhb"
  ],
  "sources_failed": [],
- "sites_before_probe": 342,
- "sites_after_probe": 334,
+ "sites_before_probe": 341,
+ "sites_after_probe": 333,
  "per_source": {
   "qist/js": 222,
   "qist/jsm": 29,
   "qist/ds": 1,
-  "clun": 77,
+  "clun": 76,
   "jundie": 2,
   "ysc/xiaoma": 12,
   "ysc/wangerxiao": 0,
@@ -27,12 +27,12 @@
   "apaodh/xhb": 7
  },
  "probe_notes": {
-  "script-fail": 144,
   "jar-site": 64,
-  "script": 84,
+  "script-fail": 144,
+  "script": 83,
   "cms": 32,
-  "cms-empty": 2,
   "no-api": 8,
+  "cms-empty": 2,
   "cms-timeout": 8
  },
  "spider": {
