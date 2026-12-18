@@ -702,6 +702,16 @@
    "changeable": 1
   },
   {
+   "key": "ikanpp",
+   "name": "iKanPP • 外",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/py/ikanpp.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1
+  },
+  {
    "key": "Ncat",
    "name": "网飞猫",
    "type": 3,
@@ -1098,6 +1108,16 @@
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/py/红果短剧.py",
    "genre": "shortdrama",
    "searchable": 1
+  },
+  {
+   "key": "dongpiandi",
+   "name": "懂片帝 • AI",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/py/懂片帝.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1
   },
   {
    "key": "py_高清电影",
