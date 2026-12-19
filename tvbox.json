@@ -377,12 +377,6 @@
    "api": "https://apibfzy.com/api.php/provide/vod/"
   },
   {
-   "key": "艾旦",
-   "name": "艾旦 | 采集",
-   "type": 1,
-   "api": "https://www.lovedan.net/api.php/provide/vod/"
-  },
-  {
    "key": "光速",
    "name": "光速 | 采集",
    "type": 1,
@@ -1821,12 +1815,6 @@
    "changeable": 0
   },
   {
-   "key": "pansou",
-   "api": "http://so.yinpai.xyz/wanpan.php?type=quark|uc|baidu|tianyi|xunlei|123",
-   "name": "盘搜|集合",
-   "type": 4
-  },
-  {
    "key": "索尼",
    "name": "影视 • 索尼[直连]",
    "type": 0,
@@ -1884,6 +1872,12 @@
    "name": "旺旺 | 采集",
    "type": 1,
    "api": "https://api.wwzy.tv/api.php/provide/vod/"
+  },
+  {
+   "key": "艾旦",
+   "name": "艾旦 | 采集",
+   "type": 1,
+   "api": "https://www.lovedan.net/api.php/provide/vod/"
   },
   {
    "key": "四个圈",
@@ -2899,6 +2893,12 @@
    "ext": "http://home.jundie.top:666/JS/dr_py/js/爱看机器人.js"
   },
   {
+   "key": "pansou",
+   "api": "http://so.yinpai.xyz/wanpan.php?type=quark|uc|baidu|tianyi|xunlei|123",
+   "name": "盘搜|集合",
+   "type": 4
+  },
+  {
    "key": "tenteng",
    "name": "落日|网站",
    "type": 3,
@@ -3033,8 +3033,7 @@
   {
    "name": "歌手直播",
    "type": 0,
-   "url": "https://mgtv.ottiptv.cc/mglist.m3u",
-   "ua": "okhttp/3.15"
+   "url": "https://mgtv.ottiptv.cc/mglist.m3u"
   },
   {
    "name": "虎牙一起看",

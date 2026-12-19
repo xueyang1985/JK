@@ -387,13 +387,6 @@
    "searchable": 1
   },
   {
-   "key": "艾旦",
-   "name": "艾旦 | 采集",
-   "type": 1,
-   "api": "https://www.lovedan.net/api.php/provide/vod/",
-   "searchable": 1
-  },
-  {
    "key": "光速",
    "name": "光速 | 采集",
    "type": 1,
@@ -412,6 +405,13 @@
    "name": "极速 | 采集",
    "type": 1,
    "api": "https://jszyapicj.com/api.php/provide/vod/",
+   "searchable": 1
+  },
+  {
+   "key": "牛牛",
+   "name": "牛牛 | 采集",
+   "type": 1,
+   "api": "https://api.niuniuzy.me/api.php/provide/vod/",
    "searchable": 1
   }
  ],
@@ -508,8 +508,7 @@
   {
    "name": "歌手直播",
    "type": 0,
-   "url": "https://mgtv.ottiptv.cc/mglist.m3u",
-   "ua": "okhttp/3.15"
+   "url": "https://mgtv.ottiptv.cc/mglist.m3u"
   },
   {
    "name": "虎牙一起看",

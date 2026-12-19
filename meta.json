@@ -1,5 +1,5 @@
 {
- "built_at_utc": "2026-12-18T23:58:33Z",
+ "built_at_utc": "2026-12-19T23:38:23Z",
  "main_source": "qist/js",
  "sources_ok": [
   "qist/js",
@@ -27,13 +27,13 @@
   "apaodh/xhb": 7
  },
  "probe_notes": {
-  "script": 83,
-  "jar-site": 64,
   "script-fail": 145,
-  "cms-empty": 2,
-  "cms": 40,
+  "jar-site": 64,
+  "script": 83,
+  "cms": 38,
   "no-api": 8,
-  "cms-timeout": 6
+  "cms-empty": 3,
+  "cms-timeout": 7
  },
  "spider": {
   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar",
