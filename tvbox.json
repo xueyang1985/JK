@@ -3,10 +3,80 @@
  "wallpaper": "https://wallpaper-1tg.pages.dev/",
  "sites": [
   {
+   "key": "量子",
+   "name": "影视 | 量子[直连]",
+   "type": 1,
+   "api": "https://cj.lziapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "香港剧",
+    "韩国剧",
+    "欧美剧",
+    "记录片",
+    "台湾剧",
+    "日本剧",
+    "海外剧",
+    "泰国剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫"
+   ]
+  },
+  {
+   "key": "率率",
+   "name": "影视 | 率率[直连]",
+   "type": 1,
+   "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "categories": [
+    "国产剧",
+    "韩剧",
+    "日剧",
+    "港剧",
+    "台剧",
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "战争片",
+    "恐怖片",
+    "剧情片",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "大陆综艺",
+    "日韩综艺"
+   ]
+  },
+  {
+   "key": "暴風",
+   "name": "影视 | 暴風[直连]",
+   "type": 1,
+   "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "changeable": 1
+  },
+  {
    "key": "电影天堂",
    "name": "影视 • 电影天堂",
    "type": 1,
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+   "api": "https://api.dyttcj.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -49,7 +119,7 @@
    "key": "量子",
    "name": "影视 • 量子[直连]",
    "type": 1,
-   "api": "https://cj.lziapi.com/api.php/provide/vod/",
+   "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "categories": [
     "动作片",
@@ -117,7 +187,7 @@
    "key": "U酷资源風",
    "name": "影视 • 尤酷[直连]",
    "type": 1,
-   "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/",
    "searchable": 1,
    "categories": [
     "综艺",
@@ -208,7 +278,7 @@
    "key": "率率",
    "name": "影视 • 率率[直连]",
    "type": 1,
-   "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+   "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
@@ -262,7 +332,7 @@
    "key": "暴風",
    "name": "影视 • 暴風[直连]",
    "type": 1,
-   "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+   "api": "https://apibfzy.com/api.php/provide/vod/",
    "searchable": 1,
    "changeable": 1
   },
@@ -371,10 +441,10 @@
    "api": "https://api.yyzy-tv.vip/inc/apijson.php"
   },
   {
-   "key": "暴风",
-   "name": "暴风 | 采集",
+   "key": "电影天堂",
+   "name": "天堂 | 采集",
    "type": 1,
-   "api": "https://apibfzy.com/api.php/provide/vod/"
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/"
   },
   {
    "key": "光速",
@@ -1672,13 +1742,6 @@
    "ext": {}
   },
   {
-   "key": "py_juok3",
-   "name": "剧OK[py]",
-   "type": 3,
-   "api": "https://clun.top/py/juok3.py",
-   "ext": {}
-  },
-  {
    "key": "apple",
    "name": "apple[js]",
    "type": 3,
@@ -1816,9 +1879,44 @@
   },
   {
    "key": "索尼",
-   "name": "影视 • 索尼[直连]",
+   "name": "影视 | 索尼[直连]",
    "type": 0,
    "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
+   "searchable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "欧美剧",
+    "港剧",
+    "台剧",
+    "韩剧",
+    "日剧",
+    "泰剧",
+    "纪录片",
+    "海外剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫",
+    "影视解说"
+   ]
+  },
+  {
+   "key": "索尼",
+   "name": "影视 • 索尼[直连]",
+   "type": 0,
+   "api": "https://suonizy.com/api.php/provide/vod/at/xml/",
    "searchable": 1,
    "categories": [
     "动作片",
