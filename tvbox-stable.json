@@ -447,6 +447,12 @@
    "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/"
   },
   {
+   "key": "艾旦",
+   "name": "艾旦 | 采集",
+   "type": 1,
+   "api": "https://www.lovedan.net/api.php/provide/vod/"
+  },
+  {
    "key": "光速",
    "name": "光速 | 采集",
    "type": 1,
@@ -1514,6 +1520,12 @@
    "ext": {}
   },
   {
+   "key": "pansou",
+   "api": "http://so.yinpai.xyz/wanpan.php?type=quark|uc|baidu|tianyi|xunlei|123",
+   "name": "盘搜|集合",
+   "type": 4
+  },
+  {
    "key": "索尼",
    "name": "影视 | 索尼[直连]",
    "type": 0,
@@ -1606,12 +1618,6 @@
    "name": "旺旺 | 采集",
    "type": 1,
    "api": "https://api.wwzy.tv/api.php/provide/vod/"
-  },
-  {
-   "key": "艾旦",
-   "name": "艾旦 | 采集",
-   "type": 1,
-   "api": "https://www.lovedan.net/api.php/provide/vod/"
   },
   {
    "key": "四个圈",
@@ -1745,12 +1751,6 @@
    "ext": {
     "site": "https://www.hkybqufgh.com,https://www.sizhengxt.com,https://0996zp.com,https://9zhoukj.com/,https://www.sizhengxt.com,https://www.tjrongze.com,https://www.jiabaide.cn,https://cqzuoer.com"
    }
-  },
-  {
-   "key": "pansou",
-   "api": "http://so.yinpai.xyz/wanpan.php?type=quark|uc|baidu|tianyi|xunlei|123",
-   "name": "盘搜|集合",
-   "type": 4
   },
   {
    "key": "全网",
