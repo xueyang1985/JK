@@ -1884,6 +1884,12 @@
    "changeable": 0
   },
   {
+   "key": "pansou",
+   "api": "http://so.yinpai.xyz/wanpan.php?type=quark|uc|baidu|tianyi|xunlei|123",
+   "name": "盘搜|集合",
+   "type": 4
+  },
+  {
    "key": "索尼",
    "name": "影视 | 索尼[直连]",
    "type": 0,
@@ -2998,12 +3004,6 @@
    "type": 3,
    "api": "http://home.jundie.top:666/JS/dr_py/libs/drpy.min.js",
    "ext": "http://home.jundie.top:666/JS/dr_py/js/爱看机器人.js"
-  },
-  {
-   "key": "pansou",
-   "api": "http://so.yinpai.xyz/wanpan.php?type=quark|uc|baidu|tianyi|xunlei|123",
-   "name": "盘搜|集合",
-   "type": 4
   },
   {
    "key": "tenteng",
