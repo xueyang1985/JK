@@ -447,12 +447,6 @@
    "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/"
   },
   {
-   "key": "艾旦",
-   "name": "艾旦 | 采集",
-   "type": 1,
-   "api": "https://www.lovedan.net/api.php/provide/vod/"
-  },
-  {
    "key": "光速",
    "name": "光速 | 采集",
    "type": 1,
@@ -1982,6 +1976,12 @@
    "name": "旺旺 | 采集",
    "type": 1,
    "api": "https://api.wwzy.tv/api.php/provide/vod/"
+  },
+  {
+   "key": "艾旦",
+   "name": "艾旦 | 采集",
+   "type": 1,
+   "api": "https://www.lovedan.net/api.php/provide/vod/"
   },
   {
    "key": "四个圈",
