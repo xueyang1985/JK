@@ -775,6 +775,36 @@
    "changeable": 1
   },
   {
+   "key": "kkys",
+   "name": "可可 • 影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/py/kkys.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1
+  },
+  {
+   "key": "yangguang",
+   "name": "阳光 • 影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/py/yangguang.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1
+  },
+  {
+   "key": "fqdm",
+   "name": "番茄 • 动漫",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/py/fqdm.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1
+  },
+  {
    "key": "Ncat",
    "name": "网飞猫",
    "type": 3,
@@ -1224,6 +1254,16 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
+  },
+  {
+   "key": "fantuansjz",
+   "name": "饭团 • 影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/py/饭团影视.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "changeable": 1
   },
   {
    "key": "py_高清电影",
