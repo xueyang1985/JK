@@ -1,5 +1,5 @@
 {
- "built_at_utc": "2027-01-01T01:44:34Z",
+ "built_at_utc": "2027-01-02T01:44:50Z",
  "main_source": "qist/js",
  "sources_ok": [
   "qist/js",
@@ -27,9 +27,9 @@
   "apaodh/xhb": 7
  },
  "probe_notes": {
-  "script-fail": 148,
-  "jar-site": 64,
   "script": 85,
+  "jar-site": 64,
+  "script-fail": 148,
   "cms": 42,
   "no-api": 8,
   "cms-empty": 4,
